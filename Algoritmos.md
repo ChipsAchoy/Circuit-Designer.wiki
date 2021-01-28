@@ -10,3 +10,7 @@ Este Algoritmo de ordenamiento es utilizado para ordenar listas de orden menor a
 
 ### Shell Sort
 Este Algoritmo de ordenamiento es utilizado para ordenar listas de forma parecida al Insertion Sort. El Shell Sort al obtener la lista de elementos, las divide en sublistas de igual tamaño y las ordena por el primer elemento. Así se pueden ordenar listas de elementos que sean muy extensas, de manera más rápida. El Shell Sort se utiliza en Circuit Designer para ordenar nuevamente los nombres de las resistencias colocadas y probadas en el modo simulación, esta vez de forma ascendente.
+
+## Flujo del programa
+
+## Diagrama de Clases
