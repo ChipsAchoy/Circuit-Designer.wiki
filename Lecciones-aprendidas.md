@@ -1,1 +1,1 @@
-Lessons
+Se aprendió sobre diferentes estructuras de datos, como el grafo y multigrafo, vistas en clase, además de poder programar los algoritmos de ordenamiento que se utilizaron en Circuit Designer. También se aprendió sobre la electrónica, sus leyes y cómo se puede calcular cada parte de un circuito de resistencias, así para poder 
