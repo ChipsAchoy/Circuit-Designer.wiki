@@ -1,4 +1,4 @@
-# Documentación del proyecto Super Tree Bros
+# Documentación del proyecto Circuit Designer
 
 ## Aspectos generales
 
