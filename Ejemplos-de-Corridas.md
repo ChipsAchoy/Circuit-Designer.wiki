@@ -1,5 +1,5 @@
 # Pantalla principal
-![](https://thumbs.subefotos.com/62f7d4679e2b826c00baf7cb493bd983o.jpg)
+![](https://fotos.subefotos.com/62f7d4679e2b826c00baf7cb493bd983o.png)
 
 # Ejemplo de circuito
 ![](https://subefotos.com/ver/?f1b23945162dc3d2605a7b4d4e060f32o.png)
