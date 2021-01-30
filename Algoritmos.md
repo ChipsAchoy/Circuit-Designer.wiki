@@ -14,3 +14,4 @@ Este Algoritmo de ordenamiento es utilizado para ordenar listas de forma parecid
 ## Flujo del programa
 
 ## Diagrama de Clases
+![](https://github.com/ChipsAchoy/Circuit-Designer/blob/master/imgs/Diagrama%20Circuit%20designer.png)
