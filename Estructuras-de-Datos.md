@@ -7,3 +7,4 @@ Un grafo es un conjunto de vértices unidos por aristas, con cada vértice tenie
 
 ### Multigrafos
 Un Multigrafo es un grafo cuyos vértices están unidos por más de una arista, mostrando más de una relación entre ellos. En Circuit Designer el multigrafo se utiliza para, nuevamente, mostrar los datos de cada resistencia, con diferencia de que se utiliza más para las resistencias que están en paralelo, puesto que éstas son más complicadas que los circuitos en serie.
+
