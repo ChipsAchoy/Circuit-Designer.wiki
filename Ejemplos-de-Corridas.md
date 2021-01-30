@@ -11,9 +11,9 @@
 
 # Algoritmo de Dijkstra y ordenamiento
 ## Búsqueda de menor resistencia
-![] (https://fotos.subefotos.com/20e902475b2a9718f5a637f3478408fco.png)
+![](https://fotos.subefotos.com/20e902475b2a9718f5a637f3478408fco.png)
 ## Búsqueda de mayor resistencia
-![] (https://fotos.subefotos.com/bb2a3d3fb7806c4b54858ae619d73a98o.png)
+![](https://fotos.subefotos.com/bb2a3d3fb7806c4b54858ae619d73a98o.png)
 
 # Txt de guardado
-![] (https://fotos.subefotos.com/7dfb9b6e8434f5d9b96c47c49102a022o.png)
+![](https://fotos.subefotos.com/7dfb9b6e8434f5d9b96c47c49102a022o.png)
